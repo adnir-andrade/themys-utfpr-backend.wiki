@@ -1,6 +1,7 @@
 [Backlog do Sistema](https://github.com/adnir-andrade/themys-utfpr-backend/wiki/Backlog-do-Sistema)
 
 ## Descrição geral
+
     O Themys Project é um assistente de campanha para Tabletop RPGs com foco em auxiliar os jogadores envolvidos a terem acesso direto as informações essenciais de seus personagens, suas campanhas e das regras do sistema de RPG. O software também visa permitir ao Dungeon Master gerenciar aspectos essenciais do sistema de RPG, fornecendo também algumas utilidades opcionais para que o DM possa automatizar partes do seu trabalho e focar mais na campanha em si.
 O software é voltado para jogadores e mestres de RPG de mesa que utilizem do sistema de regras Dungeons & Dragons ou Homebrews.
 
