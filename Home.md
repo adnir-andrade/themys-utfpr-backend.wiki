@@ -1,3 +1,4 @@
-## [Backlog do Sistema](https://github.com/adnir-andrade/themys-utfpr-backend/wiki/Backlog-do-Sistema)
-
 ## [Descrição geral](https://github.com/adnir-andrade/themys-utfpr-backend/wiki/Descri%C3%A7%C3%A3o-geral)
+    Descrição geral do projeto Themys, destacando suas funcionalidades e objetivos.
+## [Backlog do Sistema](https://github.com/adnir-andrade/themys-utfpr-backend/wiki/Backlog-do-Sistema)
+    Backlog do sistema, histórias de usuário, descrição de tarefas e validações
